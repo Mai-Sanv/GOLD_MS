@@ -1,0 +1,14 @@
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\bin\Debug\GBMS.exe.config
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\bin\Debug\GBMS.exe
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\bin\Debug\GBMS.pdb
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\bin\Debug\GBMS.xml
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.vbproj.AssemblyReference.cache
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.Form1.resources
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.Resources.resources
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.vbproj.GenerateResource.cache
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.vbproj.CoreCompileInputs.cache
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.exe
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.xml
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.pdb
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.exe.config
+C:\Users\MaiSan\Downloads\visual basic\GBMS\GBMS\obj\Debug\GBMS.Form2.resources
